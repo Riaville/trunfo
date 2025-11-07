@@ -1,0 +1,1 @@
+# Projeto Trunfo\n\nProjeto Flutter básico criado para fins de demonstração.\n\nPara rodar:\n```bash\nflutter run\n```
